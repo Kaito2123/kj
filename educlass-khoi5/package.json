@@ -1,0 +1,29 @@
+{
+  "name": "educlass-khoi5",
+  "private": true,
+  "version": "2.1.0",
+  "description": "EduClass — Hệ thống quản lý lớp học, lọc điểm Excel đa cột Test, điểm danh, phân quyền 3 cấp SHA-256 & TKB Live (Khối 5 TH Võ Thị Sáu)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173 --open",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "sync:standalone": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/sync-standalone.ps1"
+  },
+  "dependencies": {
+    "firebase": "^11.4.0",
+    "lucide-react": "^0.479.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.14",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.14",
+    "vite": "^6.2.2"
+  }
+}
